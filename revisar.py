@@ -5,7 +5,7 @@ from datetime import datetime, timedelta, timezone
 
 TOKEN = os.environ["BOT_TOKEN"]
 CHAT_ID = -1004443707334
-DIAS_LIMITE = 0.0001
+DIAS_LIMITE = 30
 ARCHIVO = "miembros.json"
 API = f"https://api.telegram.org/bot{TOKEN}"
 
